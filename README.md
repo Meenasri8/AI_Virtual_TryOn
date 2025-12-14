@@ -1,2 +1,11 @@
-# AI_Virtual_TryOn
-AI Virtual Clothes Try-On System with Avatar, Size Recommendation &amp; AI Stylist
+# AI Virtual Clothes Try-On App
+
+This project is an AI-based virtual clothes try-on system designed for online shopping.
+
+Features:
+- Personalized avatar creation
+- Virtual try-on of clothes
+- Size recommendation engine
+- AI stylist and outfit suggestions
+
+Status: Project setup phase.
